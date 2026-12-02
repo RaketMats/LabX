@@ -1,11 +1,27 @@
 # Under Development
 ## Start Here
-Inspect/Observe. Where are we:  
+Inspect/Observe. Where are we. This is the most basic building block. To continously reflect on where we are in the work, what work we have done and how we move forward:  
+### First it is 'Engagement Model'
+- Have we a clear engagement model, a clear mission for our work from our stakeholders.
+- What type of project, is that clear and is it then clear what we shall do?
+  - According to RUP or any other basic develoment model. Is it to build or buy/procurement. Is it a rollout-project. Is it a sustain project.
+  - Then our role. Shall we develop, lead development, or participate in a design team or is it about review or is it about book-keeping i.e. just document what others have done.
+  - Then about our role, architecture and if so which role, design, development/lead developer.
+  
+### Work type
+- From all these, we then reflect upon the design situation. Can and have we established a discovery way of working or is the organsation more of a hierarchial type and shall we instead plan and execute, and what are the possibilities for a more agile, lean way of working.
+- What is our engagament model, do we have mandate, is our role clear, are our stakeholders listening to about what we say about deliverablew and type of work or do they decide instaed or can we coopoerate.
+
+### How we address this
+- If it is a new project we need to establish after reflecting upon above.
+- If it is an ongoing project we need to reevaluate
+
+### Then continue here...
 - Have we defined 'what do we need to learn'. <tbd link to tool that examines, judgements etc.>
 - Have we defined the domain. <tbd link to sub-page with tools, Analog helpers etc. that e.g. what are the domains, how are they built via business objects, is the usage in place etc.>  
 - Have we gone through all aspects on the domain model. <tbd link but e.g. is 'the Snowman' implemented etc.>
 
-Hmm, dont know where to put this but: Object oriented architecture and design. Coplien and Lean Architecture is probably the best start, a simple model, easy to grasp, natural, but DDD has more nuances, deepens differnet concepts. Sundblad is more like Coplien. But in the end they all describe the same way of working: Understand the domain by building a way to include domain experts into the design loop, via a shared language and other means. Design from this knowledge, using models, primarily in as close to code as possible, i.e. object models, interfaces et al but also graphical models. Use patterns like Copliens 'Deliverables' and 'Artefacts'-models/patterns, the ABCDesEnt-pattern and language like Edgy. Important thing is that 'understanding the domain' is not the only thing, understanding users and business outcome/impact is as important, bug start with domain understanding to understand what to offer users.
+Hmm, dont know where to put this but: Object oriented architecture and design. Coplien and Lean Architecture is probably the best start, a simple model, easy to grasp, natural, but DDD has more nuances, deepens differnet concepts. Sundblad is more like Coplien and very useful as is also 'Business Engineering with Object Technology'. But in the end they all describe the same way of working: Understand the domain by building a way to include domain experts into the design loop, via a shared language and other means. Design from this knowledge, using models, primarily in as close to code as possible, i.e. object models, interfaces et al but also graphical models. Use patterns like Copliens 'Deliverables' and 'Artefacts'-models/patterns, the ABCDesEnt-pattern and language like Edgy. Important thing is that 'understanding the domain' is not the only thing, understanding users and business outcome/impact is as important, bug start with domain understanding to understand what to offer users.
 
 # Old Structure
 Restructure below texts etc.
