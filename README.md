@@ -12,6 +12,9 @@ Inspect/Observe. Where are we. This is the most basic building block. To contino
 - From all these, we then reflect upon the design situation. Can and have we established a discovery way of working or is the organsation more of a hierarchial type and shall we instead plan and execute, and what are the possibilities for a more agile, lean way of working.
 - What is our engagament model, do we have mandate, is our role clear, are our stakeholders listening to about what we say about deliverablew and type of work or do they decide instaed or can we coopoerate.
 
+### Level of innovation
+En annan tidig aspekt är 'level of innovation'. Detta är hur mycket vi fokuserar på användare och vad de behöver. Om det är ren innovation och handlar om att hitta och förstå ett nytt behov så börjar man med att lista anävndare, förstå deras situation och behov. Därefter forma en lösning och utvärdera om det finns affärsmässiga möjligheter. Ett exempel på detta är Tony Fadells TED Talk om design: https://www.youtube.com/watch?v=9uOMectkCCs. Men i de flesta fall är användares perspektiv mycket mera likvärdigt med vad verksdamheten vill, hur vi formar domänkunskapen till ett användbart system. Avvägningen är om förståelse är det primära och shaping of a solution, det sekundära. 
+
 ### How we address this
 - If it is a new project we need to establish after reflecting upon above.
 - If it is an ongoing project we need to reevaluate
@@ -19,9 +22,76 @@ Inspect/Observe. Where are we. This is the most basic building block. To contino
 ### Then continue here...
 - Have we defined 'what do we need to learn'. <tbd link to tool that examines, judgements etc.>
 - Have we defined the domain. <tbd link to sub-page with tools, Analog helpers etc. that e.g. what are the domains, how are they built via business objects, is the usage in place etc.>  
+
 - Have we gone through all aspects on the domain model. <tbd link but e.g. is 'the Snowman' implemented etc.>
 
-Hmm, dont know where to put this but: Object oriented architecture and design. Coplien and Lean Architecture is probably the best start, a simple model, easy to grasp, natural, but DDD has more nuances, deepens differnet concepts. Sundblad is more like Coplien and very useful as is also 'Business Engineering with Object Technology'. But in the end they all describe the same way of working: Understand the domain by building a way to include domain experts into the design loop, via a shared language and other means. Design from this knowledge, using models, primarily in as close to code as possible, i.e. object models, interfaces et al but also graphical models. Use patterns like Copliens 'Deliverables' and 'Artefacts'-models/patterns, the ABCDesEnt-pattern and language like Edgy. Important thing is that 'understanding the domain' is not the only thing, understanding users and business outcome/impact is as important, bug start with domain understanding to understand what to offer users.
+## Design work
+### Object Oriented
+This is Object oriented architecture and design since this site relates to Development and Design of Digital Product. Coplien and Lean Architecture is probably the best start, a simple model, easy to grasp, natural, but DDD has more nuances, deepens differnet concepts. Sundblad is more like Coplien and very useful as is also 'Business Engineering with Object Technology'. But in the end they all describe the same way of working: Understand the domain by building a way to include domain experts into the design loop, via a shared language and other means. Design from this knowledge, using models, primarily in as close to code as possible, i.e. object models, interfaces et al but also graphical models. Use patterns like Copliens 'Deliverables' and 'Artefacts'-models/patterns, the ABCDesEnt-pattern and language like Edgy. Important thing is that 'understanding the domain' is not the only thing, understanding users and business outcome/impact is as important, bug start with domain understanding to understand what to offer users.
+- So here we need to define, and this is tbd, how to work with this in a 'the Flipped' and 'Judgement and Pivot Persevere' way. 
+- But something like, have we a clear and shared udnerstanding of the Domain.  
+- Have we identified users and what they think about usability, including their Mental Model.
+- Have we built this udnerstnading 'A MOre Graphical Way', ie.. in user and domain experts lanugage.
+- Have we then started to make the 'Overlays' and started work on
+   - OOP
+   - System theory
+
+### About object orientation and systems theory even when not writing code
+Building systems is always about people, use cases and something that solves this. What solves can be an application that we build from ground up. Or it can be an application someone else builds. Or it can be of the shelf applications. It is still a digital product that we use to solve our business needs and using it, producing things is a kind of system and need to be addressed as a system and it therefore need to be addressed with an object oriented mindset and a discovery, probe/sense way of working.  
+
+### How do we model and drive design work from an object, domain driven, systems theory perspective
+If we have an object oriented solution, objects shall be cohesive and have clear interfaces for low and defined coupling. There are other fundamental principles, but let's start with these.  
+If we have an application, this will be realised via code, classes and objects and their implementation thourhg inheritance, interface descriptions, polymorphism and operator overloading et al.  
+If we instead don't build applications and systems from the ground up but instead use small applications, like in the way of a Linux system, or in an example such as a 'preingest' pipeline for digital preservation. In this case, we can still use the same principles.  
+- Extract, in a preingest-pipeline, consists of:
+  - Off the shelf or applications that we built.
+  - These need to be combined with roles and instructions. This can be described via a textfile or other.
+  - We need to define a clear 'interface' that describes this. This can be a readme-file, documentation etc.
+  - We need to define and describe 'information', e.g. what information, how is it transformed, what is in/out from the service.
+  - We need to define and describe 'split' of functionality, into e.g. 'use case services' or information in 'information services'.
+
+
+
+### Other things
+- Another way of working is the cadence from frontend, to backend and business layer and information layer. 'the Plastic Heap'. Checklist: Is separation clearly identified. Are patterns followed. 
+- Use architectural frameworks such as Edgy or Archimate and checklist: Go through different elements, are there anyone missing, such as organsiation or channels and touchpoints etc. 
+- Use patterns, simple ones such as 'viability, feasability, usability' or more elaborate such as ABCDesEnt or Sundblad entity, usecase, information etc. servises. Checklist: Go through different patterns and check agains work, what can be useful, and where used do we follow and what are exceptions made and document these etc.
+- More overall concepts. MVC or DCI(Coplien). Checklist: What can be useful etc.
+
+Alltså, businessförmågor i form av rutiner, applikationer, roller osv. har ju precis som coplien ritar upp software ojects, också 'screens' som ger 'suability' i form av dokument, en websida or whatver som ocks ger en användarupplevelse!
+
+Sedan alltså, beskriv abcdes o att d kan vara ett arbetssätt,,applikationer osv. Inte bara OOP.
+Beskriv Flippedno att man alltså periodoskt skall ta en titt,,judge, har vi fyllt i mallen osv.
+
+Beskriv Coplien wow osv.
+
+Sedna om förmågor. Alltså biz object i Bv, de skall vara encapsulated, informaiton skall beskrivas o ägas o visas hur det skickas runt eller finns i typ en information service som Sundblad lärde ut. Tydliga gränssnitt alltså o överlämning av funktion. precis same som en OOP modell fast i dessa verksamhtsförmågor eller vad jag skall kalla dem när det gäller hur preingest är modellerad o förstådd.
+
+O d leder t förmågor. Varöfr skall det vara det. När hörde jag detta först, tror det var i samband m Msofts Motion o sedan har d funnits i Ineras förmågor. Men varför. Är det inte isällte Copliens tnk o Busines object o patterns o OOP o där finns ju inte förmågor. Colien har DCI t.ex. 
+Istället, bygg upp en förmåga som en mall, med allt som ingår i Edgy t.ex. Ha vid the flipped att jämfraö mot istället men förska inte tänka i o planera utifårn att ta fram osv. Det blir fel tror jag. Förmågor är inte en naturlag utan istället bara ngt som beskriver, innehåller den helhet som behövs o tar vid där processer inte räcker till, tror jag. Tänk i ngt annat.  Tänk mera i vad som behövs, t.ex use case vs feture. Sedan när man gör th eflipped o jämför, har vi med allt, ja då listas d som beöhvs, inkl organisaionen osv. 
+Tänk istället i Edgy, är allt från Edgy med, t.ex channel saknas i förmågor väl. 
+
+Ett sätt att lära sig att tänka i förmågor kan vara tåg och block. Se ett block som ett objekt. Den har en funktion, tåg eller inget tåg. Den har information som den överför t nästa block s.as. som ger klarsignal eller stopp osv. Se om denna funkar som konceptuell förklaringsmodell. Se sedan om det behövs förmågeperspektivet, alltså roller o roganisation, typ tågklarerare o organisation är den central som hanterar just denna sträcka o sedan för över t nästa. Eller tänk i det DDD-boken beskriver, flygledning, det är ju rätt same. Anvöänd den o modellera egna objekt.
+
+# radical om 'Förmågor'/'Capabilities' o varför skall vi använda dem...
+Men, #radical, vad är egentligen en förmåga? Varifrån kommer detta begrepp? Varför används det öht. Första gången var nog i Msoft 'Motion'. Sedan använder t.ex Inera begreppet. Sundblad hade i sin gamla kurs 'Capability Services' men dessa är utbytta mot 'entity services' osv. Coplien eller DDD does not mention capabilties at all?  
+Instead. Yes. Capabilies can be a kind fo pattern, but not the over arching one. Instead, OOP, Systems Theory shall be the over arching. Capabilities patterns such as ABCDesEnt or actually, Edgy Elements is probably better. 
+
+
+### Code
+In the end, digital products shall be code. All the domain knowledge, use cases and features that meet them. Roles that are involvoed. Informatoin handled. All these shall be rendered in code. And c++ is a good way to do this, even if it is only applications, instructions etc. and not an application or system, or if a system is built in some other kind of development environment than c++. But all different design patterns, the generality of c++ as language makes it the most suited when visualising, making mockups and prototype work.
+
+
+## Overall way of working - the Flipped
+This is about the recurring refelction. Not fixed 'takt'. Depends on organisational type and work mode, strict hiearachial and control and plan or agile, lean and pull and follow. If it is more strict then the 'DPoM'-situation and establishing this is more important and try to work as flipped as possible...
+
+## Overall way of working - the Pigalles and Discovery
+This is about discover of
+- 'What do we need to learn'
+- the work we do, our mandate, role ets. See above
+- what artefacts to product, form and even style
+- then stories, tasks to do.
+
 
 # Old Structure
 Restructure below texts etc.
