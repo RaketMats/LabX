@@ -1,6 +1,13 @@
 # Under Development
 ## Start Here
 Inspect/Observe. Where are we. This is the most basic building block. To continously reflect on where we are in the work, what work we have done and how we move forward:  
+- Before even working according to what is suggested here, it is of uttermost importance that the question is formulated and then addressed, 'What do we need to lear'. Maybe we already have a way of working, then skip this or just read for some ideas or amusement.  
+- Then start to work on establishing a situation where the questions can be addressed.
+
+### Common Sense. Being Clear. Listening. Being Structured, Neatness and Some Order but not too much
+There are some important virtues for a developer, architect, designer role. First of all to be clear towards stakeholders, team, users. What is expected, agree upon that, who and when shall deliver this. Have some way of formulating, be it a document, a backlog with stories or whatever. What is the task at hand, have all agreed upon, follow up, reflect upon whether what is decided is still relevant. Retrospect and improve way of workings.  
+Take care of the easy things, such as templates, organise where artefacts are stored, verison controlled, make them easy to find. Common sense stuff. Read and use e.g. 'Common Sense Framework' and then apply Lean, Agile way of workings which is all about being clear, structured, having control just in another way than a hierarchial organisation.  
+
 ### First it is 'Engagement Model'
 - Have we a clear engagement model, a clear mission for our work from our stakeholders.
 - What type of project, is that clear and is it then clear what we shall do?
